@@ -1,1 +1,7 @@
-4.2
+{
+  "success": true,
+  "version": "4.2",
+  "md5": "123",
+  "download_link": "https://google.com",
+  "message": "Officer System Active"
+}
